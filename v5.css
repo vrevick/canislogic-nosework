@@ -277,3 +277,7 @@ body.regular .price .regular-only,body.regular .dock .regular-only{display:inlin
   *{animation:none!important;transition:none!important}
   .js [data-fade],.js [data-rise] .w>span{opacity:1;transform:none}
 }
+
+.buybox__legal{margin:14px 0 0;font-size:13px;line-height:1.5;opacity:.75;text-align:center}
+.buybox__legal a,.foot__links a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.foot__links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;margin-top:24px;font-size:14px}
