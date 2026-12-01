@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Canis Logic | Spletni tečaj Nosework</title>
+<meta name="description" content="Naučite psa, da sam poišče določen vonj in vam pokaže, kje ga je našel. Spletni tečaj Nosework v 9 modulih.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v5.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a href="#hero" aria-label="Canis Logic, na vrh"><img src="assets/logo-on-dark.svg" alt="Canis Logic"></a>
+  <a class="btn btn--s" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a>
+</header>
+
+<main id="story">
+<svg class="trail" id="trail" aria-hidden="true">
+  <defs><clipPath id="clip"><rect id="clipRect" x="-50" y="0" width="200%" height="0"/></clipPath></defs>
+  <path id="pBase" class="trail__base"/>
+  <path id="pDone" class="trail__done" clip-path="url(#clip)"/>
+</svg>
+<div class="nose" id="nose" aria-hidden="true"><i></i><i></i></div>
+
+<section class="hero ink" id="hero">
+  <div class="wrap hero__grid">
+    <figure class="hero__media">
+      <video id="video" autoplay muted loop playsinline poster="assets/indication-lying.jpg" aria-label="Pes leži ob viru vonja in ga nakazuje"><source src="assets/hero-loop.mp4" type="video/mp4"></video>
+      <button class="pause" id="pause" type="button">Ustavi video</button>
+    </figure>
+    <div class="hero__copy">
+      <p class="eyebrow hero__eyebrow">CANIS LOGIC / SPLETNI TEČAJ NOSEWORK</p>
+      <h1>Naučite psa, da sam poišče določen vonj in vam pokaže, kje ga je našel.</h1>
+      <p class="lead">Spoznajte, kako pes razmišlja, zaznava vonjave in se uči iskanja. Skozi 9 modulov spletnega tečaja Nosework boste spoznali sistematičen pristop k delu z nosom, ki ga lahko začnete izvajati že doma.</p>
+      <ul class="ticks">
+        <li>Od prvih osnov do samostojnega iskanja</li>
+        <li>Teorija in praktični prikazi treningov</li>
+        <li>Znanje iz delovne in reševalne kinologije</li>
+        <li>Primerno tudi za popolne začetnike</li>
+      </ul>
+      <a class="btn hero__btn" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a>
+    </div>
+  </div>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec paper" id="problem">
+  <div class="wrap col">
+    <div class="head">
+      <p class="eyebrow" data-fade>KO PRI TRENINGU NE VESTE, KAKO NAPREJ</p>
+      <h2 data-rise>Vaš pes ima izjemen nos. Kako ga boste naučili, da ga uporablja pri delu?</h2>
+    </div>
+    <div>
+      <div class="prose">
+        <p data-fade>Morda iščete novo aktivnost, s katero bi svojega psa miselno zaposlili. Morda ste že poskusili skrivati priboljške, kupili pripomočke za delo z nosom ali si na spletu ogledali nekaj posnetkov treningov.</p>
+        <p class="strong" data-fade>Toda ko začnete trenirati sami, se hitro pojavijo vprašanja.</p>
+      </div>
+      <ul class="asks">
+        <li data-fade><figure><img src="assets/box-sniff.jpg" alt="" loading="lazy"></figure><p>Pes povoha predmet, vi pa ne veste, kaj narediti v naslednjem koraku.</p></li>
+        <li data-fade><figure><img src="assets/dog-looks.jpg" alt="" loading="lazy"></figure><p>Med iskanjem se obrača proti vam in čaka na pomoč.</p></li>
+        <li data-fade><figure><img src="assets/indication-wait.jpg" alt="" loading="lazy"></figure><p>Najde vonj, vendar vam ne zna jasno pokazati, kje je.</p></li>
+        <li data-fade><figure><img src="assets/field-sniff.jpg" alt="" loading="lazy"></figure><p>Pri zahtevnejših nalogah izgubi osredotočenost.</p></li>
+        <li data-fade><figure><img src="assets/field-prepare.jpg" alt="" loading="lazy"></figure><p>Niste prepričani, kdaj ga nagraditi in kdaj mu otežiti nalogo.</p></li>
+      </ul>
+      <p class="pull" data-fade>Vsak od teh trenutkov odpira pomembno vprašanje: kaj se je pes med treningom dejansko naučil?</p>
+      <div class="prose">
+        <p data-fade>Pri delu z nosom lahko že majhne odločitve vodnika vplivajo na to, kako bo pes razumel nalogo in kako jo bo pozneje izvajal.</p>
+        <p class="strong" data-fade>Zato je pomembno, da že od začetka razumete, kaj učite in zakaj.</p>
+      </div>
+    </div>
+  </div>
+  <i class="knot" style="--y:40%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec ink" id="metoda">
+  <div class="wrap col">
+    <div class="head">
+      <p class="eyebrow" data-fade>METODOLOGIJA CANIS LOGIC</p>
+      <h2 data-rise>Kako psa naučiti, da ve, kaj išče?</h2>
+    </div>
+    <div class="prose">
+      <p data-fade>Pes svet okoli sebe doživlja drugače kot človek. Vonjave mu dajejo informacije o okolju, usmerjajo njegovo vedenje in vplivajo na njegove odločitve.</p>
+      <p data-fade>Ko psa začnemo učiti iskanja določenega vonja, moramo najprej razumeti, kako bo ta vonj zanj postal pomemben.</p>
+      <p class="pull" data-fade>Kako bo vedel, kaj išče? Zakaj se bo k temu vonju vračal? Kako bo razumel, katero vedenje od njega pričakujemo?</p>
+      <p class="strong" data-fade>Na teh temeljih je zgrajen naš pristop k Noseworku.</p>
+    </div>
+  </div>
+  <ol class="wrap phases">
+    <li data-fade><figure><img src="assets/scent-holder.jpg" alt="Roka postavlja nosilec vonja" loading="lazy"></figure><h3><span>01.</span> Razumevanje</h3><p>Spoznate, zakaj pes išče, kako informacije vplivajo na njegovo vedenje in kako ciljnemu vonju ustvariti vrednost.</p></li>
+    <li data-fade><figure><img src="assets/handler-setup.jpg" alt="Vodnik ob psu med strukturirano vajo" loading="lazy"></figure><h3><span>02.</span> Jasna izvedba</h3><p>Naučite se pripraviti trening, pravilno nagrajevati psa in postopoma razvijati njegovo sposobnost prepoznavanja ter iskanja vonja.</p></li>
+    <li data-fade><figure><img src="assets/field-search.jpg" alt="Pes samostojno išče" loading="lazy"></figure><h3><span>03.</span> Zanesljivost</h3><p>Postavite temelje za samostojno iskanje in jasno nakazovanje, pri katerem se pes vedno manj zanaša na vašo pomoč.</p></li>
+  </ol>
+  <div class="wrap col">
+    <div class="prose"><p data-fade>Vsaka naslednja vaja temelji na znanju, ki sta ga s psom pridobila v prejšnjem koraku. Tako boste lažje razumeli, kdaj je čas za napredovanje in kdaj se je smiselno vrniti k osnovam.</p></div>
+  </div>
+  <i class="knot" style="--y:30%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec paper" id="znanje">
+  <div class="wrap col">
+    <div class="head">
+      <p class="eyebrow" data-fade>KAJ BOSTE ZNALI</p>
+      <h2 data-rise>Od prvega stika z vonjem do samostojnega iskanja.</h2>
+    </div>
+    <div>
+      <div class="prose"><p data-fade>V tečaju boste spoznali celoten proces začetne faze učenja Noseworka.</p></div>
+      <ul class="outcomes">
+        <li data-fade><figure><img src="assets/field-close.jpg" alt="" loading="lazy"></figure><div><h3>Razumeli boste, zakaj pes išče.</h3><p>Spoznali boste povezavo med vonjem, motivacijo in vedenjem psa.</p></div></li>
+        <li data-fade><figure><img src="assets/scent-holder.jpg" alt="" loading="lazy"></figure><div><h3>Ciljnemu vonju boste znali ustvariti vrednost.</h3><p>Naučili se boste, kako psu predstaviti vonj, ki ga bo pozneje iskal.</p></div></li>
+        <li data-fade><figure><img src="assets/field-evening.jpg" alt="" loading="lazy"></figure><div><h3>Znali boste izvesti prve treninge.</h3><p>Od priprave pripomočkov do pravilnega trenutka nagrajevanja in uporabe markerja.</p></div></li>
+        <li data-fade><figure><img src="assets/field-sniff.jpg" alt="" loading="lazy"></figure><div><h3>Psa boste znali učiti razlikovanja med vonjavami.</h3><p>Spoznali boste, kako postopoma uvajati različne vonjave in predmete ter ohranjati jasnost naloge.</p></div></li>
+        <li data-fade><figure><img src="assets/indication-close.jpg" alt="" loading="lazy"></figure><div><h3>Spoznali boste proces razvoja nakazovanja.</h3><p>Naučili se boste, kako razvijati vedenje, s katerim vam pes sporoči, da je našel iskani vonj.</p></div></li>
+        <li data-fade><figure><img src="assets/field-focus.jpg" alt="" loading="lazy"></figure><div><h3>Znali boste postaviti temelje za samostojno iskanje.</h3><p>Razumeli boste svojo vlogo med treningom in kako psu omogočiti, da nalogo rešuje sam.</p></div></li>
+      </ul>
+    </div>
+  </div>
+  <i class="knot" style="--y:25%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec ink road" id="moduli">
+  <div class="wrap road__head head">
+    <p class="eyebrow" data-fade>VSEBINA TEČAJA</p>
+    <h2 data-rise>9 modulov. Jasen vrstni red učenja.</h2>
+    <div class="prose"><p data-fade>Od razumevanja pasjega vedenja do samostojnega dela z nosom. Vsak modul vas pripravi na naslednjo fazo treninga.</p></div>
+    <i class="knot" style="--y:100%"></i>
+  </div>
+  <ol class="wrap stops">
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">01</span><details><summary><h3>Modul 01: Zakaj pes išče?</h3></summary><p>Spoznali boste, kaj psa motivira za iskanje, kakšno vlogo imajo informacije iz okolja in zakaj je razumevanje teh procesov pomembno za trening.</p></details><figure><img src="assets/andrej-181.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">02</span><details><summary><h3>Modul 02: Vrednost informacije</h3></summary><p>Naučili se boste, kako ciljnemu vonju ustvariti vrednost in zakaj je to eden ključnih temeljev nadaljnjega učenja.</p></details><figure><img src="assets/scent-holder.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">03</span><details><summary><h3>Modul 03: Prvi trening</h3></summary><p>Spoznali boste pripravo pripomočkov, prve praktične vaje, pravilen trenutek nagrajevanja in svojo vlogo pri učenju psa.</p></details><figure><img src="assets/field-prepare.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">04</span><details><summary><h3>Modul 04: Diskriminacija vonja</h3></summary><p>Naučili se boste, kako psa učiti razlikovanja med ciljnim vonjem in drugimi informacijami, ki jih zaznava med treningom.</p></details><figure><img src="assets/field-sniff.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">05</span><details><summary><h3>Modul 05: Verbalni marker</h3></summary><p>Razumeli boste vlogo verbalnega markerja in kako ga uporabljati za jasnejšo komunikacijo med učenjem.</p></details><figure><img src="assets/dog-looks.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">06</span><details><summary><h3>Modul 06: Prehod na pravo iskanje</h3></summary><p>Spoznali boste, kako od začetnih vaj postopoma preiti do nalog, pri katerih mora pes aktivno poiskati vir vonja.</p></details><figure><img src="assets/field-search.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">07</span><details><summary><h3>Modul 07: Razvoj nakazovanja</h3></summary><p>Naučili se boste, kako razvijati mirno in jasno nakazovanje ter psu pomagati razumeti, katero vedenje pričakujete ob najdbi.</p></details><figure><img src="assets/indication-lying.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">08</span><details><summary><h3>Modul 08: Povelje za iskanje</h3></summary><p>Spoznali boste, kako v proces učenja vključiti povelje za iskanje in ga povezati z že naučenim vedenjem.</p></details><figure><img src="assets/field-focus.jpg" alt="" loading="lazy"></figure></li>
+    <li class="stop"><i class="knot knot--stop"></i><span class="stop__dot" aria-hidden="true">09</span><details><summary><h3>Modul 09: Samostojnost</h3></summary><p>Razumeli boste, kako svojo pomoč postopoma zmanjševati in psu omogočiti, da pri iskanju sprejema samostojne odločitve.</p></details><figure><img src="assets/field-close.jpg" alt="" loading="lazy"></figure></li>
+  </ol>
+  <p class="wrap road__cta"><a class="btn" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a></p>
+  <i class="knot" style="--y:4%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec ink proof" id="predogled">
+  <div class="wrap col">
+    <div class="head">
+      <p class="eyebrow" data-fade>POGLEJTE, KAKO UČIMO</p>
+      <h2 data-rise>Spoznajte naš način dela, preden se odločite za tečaj.</h2>
+    </div>
+    <div class="prose">
+      <p data-fade>Pri Canis Logic želimo, da razumete tudi razloge za posamezne vaje.</p>
+      <p data-fade>V praktičnih prikazih boste lahko opazovali vedenje psa, delo vodnika in način, kako posamezne korake povezujemo v celoto.</p>
+          </div>
+  </div>
+  <figure class="wrap screen" data-fade>
+    <div class="screen__frame"><img src="assets/box-sniff.jpg" alt="Kader iz posnetka treninga" loading="lazy"></div>
+  </figure>
+  <div class="wrap col">
+    <div class="prose">
+      <h3 class="h3" data-fade>Od teorije do praktičnega dela</h3>
+      <p data-fade>Opazujte, kako se pes odzove na vonj, kdaj sledi nagrada in kakšno vlogo ima vodnik med izvedbo vaje.</p>
+    </div>
+  </div>
+  <i class="knot" style="--y:12%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec brown teacher" id="instruktor">
+  <div class="wrap teacher__head">
+    <p class="eyebrow" data-fade>SPOZNAJTE INŠTRUKTORJA</p>
+    <h2 data-rise>Znanje, ki izhaja iz dejanskega dela s psi.</h2>
+  </div>
+  <div class="wrap teacher__grid">
+    <figure data-fade><img src="assets/andrej-resevalec.jpg" width="447" height="447" alt="Andrej Žunič v reševalni opremi z dvema psoma na ruševinah" loading="lazy"><span class="teacher__year" aria-hidden="true">2013</span></figure>
+    <div class="prose">
+      <h3 class="h3">Andrej Žunič</h3>
+      <p class="role">Veterinar, IRO Lead Trainer in svetovni prvak v reševalni kinologiji.</p>
+      <p>Andrej svoje znanje razvija skozi delo z reševalnimi psi, pri katerem so razumevanje pasjega vedenja, samostojnost in zanesljivost iskanja ključnega pomena. Leta 2013 je s psom Haronom osvojil naslov svetovnega prvaka IRO v iskanju na ruševinah.</p>
+      <p>V tečaju Nosework boste spoznali njegov pristop k učenju dela z nosom. Poudarek je na razumevanju vedenja psa, jasni izvedbi treningov in postopnem razvoju znanja, na katerem lahko gradite tudi pozneje.</p>
+      <p class="label">Strokovno ozadje:</p>
+      <ul class="list">
+        <li>Veterinar</li><li>IRO Lead Trainer</li><li>Svetovni prvak IRO 2013 v iskanju na ruševinah</li><li>Izkušnje z delom in šolanjem reševalnih psov</li>
+      </ul>
+    </div>
+  </div>
+  <i class="knot" style="--y:0%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec paper fit" id="za-koga">
+  <div class="wrap col">
+    <div class="head">
+      <p class="eyebrow" data-fade>KOMU JE TEČAJ NAMENJEN?</p>
+      <h2 data-rise>Za vse, ki želijo bolje razumeti delo psa z nosom.</h2>
+    </div>
+    <div>
+      <div class="fit__rows">
+        <article data-fade><h3>Če z delom z nosom šele začenjate</h3><p>Želite s svojim psom početi nekaj novega, vendar ne veste, kje začeti. Tečaj vas seznani s temelji in postopkom prvih treningov.</p></article>
+        <article data-fade><h3>Če imate aktivnega psa</h3><p>Iščete smiselno aktivnost, pri kateri bo vaš pes uporabljal svoje naravne sposobnosti in se učil reševati naloge.</p></article>
+        <article data-fade><h3>Če ste delo z nosom že poskusili</h3><p>Vaš pes že išče, vendar imate težave z napredovanjem, nakazovanjem ali samostojnostjo. Želite bolje razumeti temelje, na katerih je zgrajeno njegovo vedenje.</p></article>
+        <article data-fade><h3>Če se že ukvarjate s kinologijo</h3><p>Zanima vas metodologija učenja detekcije vonja in želite poglobiti razumevanje začetnih faz iskanja.</p></article>
+      </div>
+      <aside data-fade>
+        <h3>Kdaj ta tečaj ni prava izbira?</h3>
+        <p>Tečaj pokriva prvo fazo učenja Noseworka. Če iščete izključno napredno tekmovalno strategijo, zahtevna iskalna območja ali pripravo na izpit, te vsebine niso njegov glavni predmet.</p>
+        <p>Za izvajanje treningov boste potrebovali čas, osnovne pripomočke in pripravljenost na postopno delo s psom.</p>
+      </aside>
+    </div>
+  </div>
+  <i class="knot" style="--y:0%"></i>
+  <i class="knot" style="--y:60%"></i>
+  <i class="knot" style="--y:100%"></i>
+</section>
+
+<section class="sec ink find" id="ponudba">
+  <div class="target" id="target" aria-hidden="true"><img src="assets/indication-close.jpg" alt=""><i></i><i></i><b class="knot knot--end"></b></div>
+  <div class="wrap find__head">
+    <p class="eyebrow" data-fade>ZAČNITE Z DELOM Z NOSOM</p>
+    <h2 data-rise>Znanje, ki ga boste lahko uporabljali pri vsakem naslednjem treningu.</h2>
+  </div>
+  <div class="offer" data-fade>
+    <h3 class="offer__name">CANIS LOGIC NOSEWORK</h3>
+    <p class="offer__sub">Spletni tečaj dela z nosom</p>
+    <p class="label">Kaj vključuje tečaj?</p>
+    <ul class="checks">
+      <li>9 vsebinsko povezanih modulov</li><li>Razlago temeljev pasjega vedenja pri iskanju</li><li>Praktične prikaze treningov</li><li>Postopen proces učenja iskanja in nakazovanja</li><li>Metodologijo, ki jo lahko izvajate doma</li>
+    </ul>
+    <div class="offer__intro launch-only">
+      <h4>Posebna uvodna ponudba</h4>
+      <p>Ob lansiranju spletnega tečaja Canis Logic Nosework smo za prvih 20 kupcev pripravili posebno uvodno ceno.</p>
+    </div>
+    <div class="buybox">
+      <p class="buybox__label launch-only">Uvodna cena</p>
+      <p class="price"><span class="launch-only">99 €</span><span class="regular-only">149 €</span></p>
+      <p class="buybox__next launch-only">Nadaljnja redna cena: 149 €</p>
+      <p class="buybox__save launch-only">Prihranite 50 € glede na nadaljnjo redno ceno.</p>
+      <a class="btn btn--wide" id="offerCta" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a>
+      <p class="buybox__fine launch-only">Po prvih 20 nakupih bo tečaj na voljo po redni ceni.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec paper faqs" id="vprasanja">
+  <div class="wrap col">
+    <div class="head">
+      <p class="eyebrow" data-fade>POGOSTA VPRAŠANJA</p>
+      <h2 data-rise>Preden začnete s tečajem.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Kaj je Nosework?</summary><div><p>Nosework oziroma delo z nosom je kinološka aktivnost, pri kateri psa učimo prepoznavanja in iskanja določenega vonja ter nakazovanja njegove lokacije.</p><p>V našem tečaju se boste naučili, kako ta proces postopoma zgraditi od prvih osnov naprej.</p></div></details>
+      <details><summary>Ali potrebujem predhodno znanje?</summary><div><p>Tečaj se začne pri temeljih dela z nosom in je zasnovan tudi za ljudi, ki se s to disciplino srečujejo prvič.</p><p>Vaje si sledijo v logičnem vrstnem redu, zato lahko najprej spoznate posamezne korake, nato pa jih prenesete v trening s svojim psom.</p></div></details>
+      <details><summary>Ali je tečaj primeren za mojega psa?</summary><div><p>Pri delu z nosom izhajamo iz naravne sposobnosti psa za zaznavanje vonjav. Posamezni psi se razlikujejo po motivaciji, predhodnih izkušnjah in hitrosti učenja.</p><p>Zato je pomembno, da trening prilagajate svojemu psu in napredujete v skladu z njegovim razumevanjem naloge.</p></div></details>
+      <details><summary>Kaj, če pri treningu naredim napako?</summary><div><p>Razumevanje posameznih korakov je pomemben del našega tečaja. Ob praktičnih vajah boste spoznali tudi razloge za določene odločitve med treningom.</p><p>To vam bo pomagalo bolje presoditi, kaj se pes uči in kdaj je smiselno prilagoditi izvedbo vaje.</p></div></details>
+      <details><summary>Ali se lahko dela z nosom naučim prek spletnega tečaja?</summary><div><p>Spletni format vam omogoča, da si ogledate razlago in praktični prikaz vaje, nato pa jo izvedete s svojim psom v okolju, ki ga poznate.</p></div></details>
+      <details><summary>Kakšno opremo potrebujem?</summary><div><p>Za začetne treninge potrebujete osnovne pripomočke za delo z vonjem, primeren nosilec vonja in nagrade za psa.</p></div></details>
+      <details><summary>Ali je tečaj primeren tudi za izkušene vodnike?</summary><div><p>Tečaj se osredotoča na začetno fazo učenja Noseworka. Primeren je tudi za vodnike, ki želijo pregledati svoje temelje, poglobiti razumevanje metodologije ali bolje razumeti posamezne korake treninga.</p><p>Napredna tekmovalna priprava ni osrednja vsebina tega tečaja.</p></div></details>
+      <details><summary>Koliko časa moram nameniti treningu?</summary><div><p>Hitrost napredovanja je odvisna od vašega psa, predhodnega znanja in razumevanja posameznih vaj.</p><p>Pri treningu je pomembno predvsem, da pes razume trenutno nalogo, preden preidete na zahtevnejšo.</p></div></details>
+      <p class="faq__cta"><a class="btn" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="close ink" id="zakljucek">
+  <img class="close__bg" src="assets/field-golden.jpg" alt="" loading="lazy">
+  <div class="wrap close__copy">
+    <p class="eyebrow" data-fade>CANIS LOGIC / NOSEWORK</p>
+    <h2 data-rise>Vaš pes je ustvarjen za iskanje. Dajte mu priložnost, da to pokaže.</h2>
+    <div class="prose">
+      <p data-fade>Spoznajte, kaj se dogaja, ko vaš pes uporablja nos, in kako lahko njegove naravne sposobnosti skozi sistematičen trening razvijate naprej.</p>
+      <p data-fade>Začnite s prvimi osnovami in s svojim psom odkrijte novo obliko skupnega dela.</p>
+    </div>
+    <div class="close__buy">
+      <p class="strong launch-only">Uvodna cena za prvih 20 kupcev: 99 €</p>
+      <p class="dim launch-only">Nadaljnja redna cena: 149 €</p>
+      <p class="strong regular-only">149 €</p>
+      <a class="btn" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot ink">
+  <img src="assets/logo-on-dark.svg" alt="Canis Logic">
+  <p>Najprej razumevanje. Nato jasna izvedba. Na koncu zanesljivost.</p>
+</footer>
+
+<div class="dock" id="dock">
+  <p><strong><span class="launch-only">99 €</span><span class="regular-only">149 €</span></strong><span class="launch-only">za prvih 20 kupcev</span></p>
+  <a class="btn" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a>
+</div>
+<script src="v5.js"></script>
+</body>
+</html>
