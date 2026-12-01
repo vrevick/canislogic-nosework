@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="v5.css?v=bea96ddb">
+<link rel="stylesheet" href="v5.css?v=496693e9">
 </head>
 <body>
 <header class="top" id="top">
@@ -26,9 +26,12 @@
 
 <section class="hero ink" id="hero">
   <div class="wrap hero__grid">
-    <figure class="hero__media">
-      <video id="video" autoplay muted loop playsinline poster="assets/indication-lying.jpg" aria-label="Pes leži ob viru vonja in ga nakazuje"><source src="assets/hero-loop.mp4" type="video/mp4"></video>
-      <button class="pause" id="pause" type="button">Ustavi video</button>
+    <figure class="hero__media vsl" id="vsl">
+      <a class="vsl__play" id="vslPlay" href="https://www.youtube.com/watch?v=npqgQLsX8B8" target="_blank" rel="noopener" aria-label="Predvajaj video o tečaju Canis Logic Nosework">
+        <img src="assets/indication-lying.jpg" alt="">
+        <span class="vsl__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span>
+        <span class="vsl__label">Poglejte video</span>
+      </a>
     </figure>
     <div class="hero__copy">
       <p class="eyebrow hero__eyebrow">CANIS LOGIC / SPLETNI TEČAJ NOSEWORK</p>
@@ -157,7 +160,10 @@
           </div>
   </div>
   <figure class="wrap screen" data-fade>
-    <div class="screen__frame"><img src="assets/box-sniff.jpg" alt="Kader iz posnetka treninga" loading="lazy"></div>
+    <div class="screen__frame">
+      <video id="video" muted loop playsinline preload="none" poster="assets/box-sniff.jpg" aria-label="Posnetek treninga: pes leži ob viru vonja in ga nakazuje"><source src="assets/hero-loop.mp4" type="video/mp4"></video>
+      <button class="pause" id="pause" type="button">Ustavi video</button>
+    </div>
   </figure>
   <div class="wrap col">
     <div class="prose">
@@ -294,6 +300,6 @@
   <p><strong><span class="launch-only">99 €</span><span class="regular-only">149 €</span></strong><span class="launch-only">za prvih 20 kupcev</span></p>
   <a class="btn" data-checkout href="https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154">Želim se vpisati v tečaj</a>
 </div>
-<script src="v5.js?v=7165727d"></script>
+<script src="v5.js?v=55e157fe"></script>
 </body>
 </html>

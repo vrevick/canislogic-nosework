@@ -1,5 +1,6 @@
 const CONFIG = {
   checkoutUrl: "https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154",
+  vslId: "npqgQLsX8B8",
   launchActive: true
 };
 
@@ -85,6 +86,19 @@ document.fonts && document.fonts.ready.then(layout);
 addEventListener("load", layout);
 
 const video = $("#video"), pause = $("#pause");
-function setPaused(p) { p ? video.pause() : video.play().catch(() => {}); pause.textContent = p ? "Predvajaj video" : "Ustavi video"; }
-pause.addEventListener("click", () => setPaused(!video.paused));
-if (calm) setPaused(true);
+let userPaused = calm;
+const label = () => { pause.textContent = userPaused ? "Predvajaj video" : "Ustavi video"; };
+new IntersectionObserver(([e]) => { if (e.isIntersecting && !userPaused) video.play().catch(() => {}); else video.pause(); }, { threshold: .35 }).observe(video);
+pause.addEventListener("click", () => { userPaused = !userPaused; userPaused ? video.pause() : video.play().catch(() => {}); label(); });
+label();
+
+$("#vslPlay").addEventListener("click", e => {
+  e.preventDefault();
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + CONFIG.vslId + "?autoplay=1&rel=0&playsinline=1";
+  f.title = "Canis Logic Nosework, video";
+  f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen = true;
+  $("#vsl").replaceChildren(f);
+  f.focus();
+});
