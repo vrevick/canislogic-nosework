@@ -1,5 +1,5 @@
 const CONFIG = {
-  checkoutUrl: "https://buy.stripe.com/dRm28rgwM5ugfTO1IWfYY01",
+  checkoutUrl: "https://buy.stripe.com/4gM3cugLjanL9dz5oY2ZO00",
   vslId: "npqgQLsX8B8",
   launchActive: true
 };
