@@ -1,5 +1,5 @@
 const CONFIG = {
-  checkoutUrl: "https://canis-logic.learnhouse.io/store/offers/b713c549-f16c-4375-af9f-d47c0be27154",
+  checkoutUrl: "https://buy.stripe.com/dRm28rgwM5ugfTO1IWfYY01",
   vslId: "npqgQLsX8B8",
   launchActive: true
 };
